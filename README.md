@@ -2,6 +2,33 @@
 
 Next.js frontend for the Marketing Campaign Goals & Audience Builder API.
 
+**Bussiness Profile**
+<img width="1440" height="816" alt="Home Screen" src="https://github.com/user-attachments/assets/4df530f0-24d0-4c0d-a9aa-bb37f045b942" />
+
+**Products or Services offer by the bussiness**
+<img width="1438" height="813" alt="Screenshot 2025-12-09 at 17 16 03" src="https://github.com/user-attachments/assets/436b87aa-8c96-4c6e-9688-d0a4341157dc" />
+
+**Industry based recommendation**
+<img width="1440" height="814" alt="Screenshot 2025-12-09 at 17 16 11" src="https://github.com/user-attachments/assets/0803f98f-29bd-434e-b9ce-cafda13440f8" />
+
+
+
+**Seed Audinace**
+<img width="1439" height="808" alt="Screenshot 2025-12-09 at 17 16 18" src="https://github.com/user-attachments/assets/eec67144-63a3-4b82-8d92-f413cd41b116" />
+
+
+**TrendSense**
+<img width="1439" height="813" alt="Trendsense Home" src="https://github.com/user-attachments/assets/2229c9a3-fc79-423f-a95c-6429df5bc88a" />
+
+**TrendSense Signals**
+
+<img width="1185" height="757" alt="Screenshot 2025-12-09 at 17 24 19" src="https://github.com/user-attachments/assets/f8342277-c9cb-4683-a35c-407adcdb24a1" />
+<img width="1185" height="757" alt="Screenshot 2025-12-09 at 17 24 11" src="https://github.com/user-attachments/assets/b408ae25-bf29-4f90-9e15-9320144fd10e" />
+<img width="1188" height="755" alt="Screenshot 2025-12-09 at 17 24 00" src="https://github.com/user-attachments/assets/5b2587a6-1cff-430a-be82-58d490af16d2" />
+
+**Adverisemment Genration**
+<img width="1439" height="810" alt="Screenshot 2025-12-09 at 17 16 38" src="https://github.com/user-attachments/assets/e597a153-cc49-4eaf-b8a7-636ab64698dd" />
+
 ## 🚀 Quick Start
 
 ```bash
@@ -221,3 +248,9 @@ To verify everything works:
 
 **Need help?** Start with [QUICK_START.md](QUICK_START.md) or [TROUBLESHOOTING.md](TROUBLESHOOTING.md)
 # MarketMind-Frontend-
+
+
+
+
+
+
